@@ -1,0 +1,58 @@
+{
+  "raw_root": "C:\\Users\\admin\\Downloads\\TTS_Projects",
+  "default_template": "learn as a kid",
+  "templates": {
+    "learn as a kid": [
+      "ru_nat",
+      "pause:0.4",
+      "de",
+      "pause:5",
+      "ru_lit",
+      "pause:0.5",
+      "de",
+      "pause:10",
+      "ru_lit",
+      "pause:0.5",
+      "de",
+      "pause:2",
+      "ru_lit",
+      "pause:2",
+      "de",
+      "pause:10"
+    ],
+    "Fuhrerschein": [
+      "de",
+      "pause:2",
+	  "ru_nat",
+      "pause:2",
+      "de",
+      "pause:2",
+      "ru_lit",
+      "pause:2",
+	  "ru_nat",
+      "pause:2"
+    ],
+    "classic": [
+      "de",
+      "pause:0.4",
+      "ru_lit",
+      "pause:0.4",
+      "de",
+      "pause:0.4",
+      "ru_nat",
+      "pause:1.0",
+      "de",
+      "pause:0.4"
+    ]
+  },
+  "projects": {
+    "impostor": {
+      "path": "C:\\Users\\admin\\Downloads\\TTS_Projects\\impostor",
+      "template": "learn as a kid"
+    },
+    "fuhrer": {
+      "path": "C:\\Users\\admin\\Downloads\\TTS_Projects\\fuhrer",
+      "template": "Fuhrerschein"
+    }
+  }
+}
