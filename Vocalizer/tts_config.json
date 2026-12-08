@@ -21,15 +21,12 @@
       "pause:10"
     ],
     "Fuhrerschein": [
-      "de",
-      "pause:2",
 	  "ru_nat",
-      "pause:2",
-      "de",
-      "pause:2",
+      "pause:1",
+
       "ru_lit",
-      "pause:2",
-	  "ru_nat",
+      "pause:1",
+	  "de",
       "pause:2"
     ],
     "classic": [
